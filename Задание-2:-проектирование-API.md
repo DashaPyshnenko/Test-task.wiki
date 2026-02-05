@@ -12,22 +12,22 @@
 ***
 1. GET /api/v1.1/StorePartners
 2.
- {
-  "total": 4,
-  "info": [
-      "id": 1,
-      "name": "METRO",
-      "description": "Ближайшая доставка сегодня 21:00-23:00",
-      "logo": "https://metro.ru/metro.png",
-      "link": "https://metro.ru",
-      "update": 123442113
-    },
-    {
-      "id": 2,
-      "name": "Ашан",
-      "description": "Ближайшая доставка сегодня 18:00-20:00",
-      "logo": "https://ashan.ru/ashan.png",
-      "link": "https://ashan.ru",
-      "update": 123442113
-    },
+ > {
+>   "total": 4,
+>   "info": [
+>       "id": 1,
+>       "name": "METRO",
+>       "description": "Ближайшая доставка сегодня 21:00-23:00",
+>       "logo": "https://metro.ru/metro.png",
+>       "link": "https://metro.ru",
+>       "update": 123442113
+>     },
+>     {
+>       "id": 2,
+>       "name": "Ашан",
+>       "description": "Ближайшая доставка сегодня 18:00-20:00",
+>       "logo": "https://ashan.ru/ashan.png",
+>       "link": "https://ashan.ru",
+>       "update": 123442113
+>     },
 
